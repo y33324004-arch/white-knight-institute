@@ -1,0 +1,519 @@
+/* =========================================
+   WHITE KNIGHT INSTITUTE
+   Baby Blue + Midnight + Violet + Emerald
+========================================= */
+
+/* ===== CSS Variables ===== */
+:root {
+  --wine: #0E0F1A;
+  --cream: #8FC8E8;
+  --paper: #F5F3FF;
+  --sage: #7C5CFF;
+  --sage-dark: #365C78;
+  --ink: #182C40;
+  --gold: #2DD4BF;
+  --emerald: #1F6B52;
+  --baby-blue-light: #DDF1FA;
+  --white: #FFFFFF;
+}
+
+/* ===== General ===== */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(circle at 10% 10%, #FFFFFF90, transparent 35%),
+    linear-gradient(135deg, #8FC8E8, #D7EFFB 55%, #F5F3FF);
+  color: var(--ink);
+  font-family: 'Nunito', sans-serif;
+  line-height: 1.7;
+}
+
+h1, h2, h3 {
+  font-family: 'Poppins', sans-serif;
+  color: var(--wine);
+  line-height: 1.2;
+}
+h1 { font-size: 54px; font-weight: 800; margin: 0; }
+h2 { font-size: 36px; font-weight: 700; margin: 0; }
+h3 { font-size: 23px; font-weight: 700; margin: 0; }
+p { margin: 0; }
+
+.wrap {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ===== Header - Flexbox ===== */
+.head {
+  background: #0E0F1A;
+  border-bottom: 2px solid var(--cream);
+}
+
+.bar {
+  min-height: 78px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  color: var(--paper);
+  font-family: 'Poppins', sans-serif;
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav {
+  background: transparent;
+  color: var(--paper);
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 10px 15px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.nav:hover,
+.nav.on {
+  color: var(--cream);
+  border-bottom: 2px solid var(--cream);
+}
+
+.menu {
+  display: none;
+  background: transparent;
+  color: var(--paper);
+  border: 1px solid var(--cream);
+  border-radius: 8px;
+  padding: 9px 16px;
+  font-family: 'Nunito', sans-serif;
+  cursor: pointer;
+}
+
+/* ===== Main Layout ===== */
+main {
+  flex: 1;
+  padding-top: 40px;
+  padding-bottom: 55px;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* ===== Home Hero ===== */
+.night {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 25px;
+  min-height: 370px;
+  padding: 45px;
+  border-radius: 22px;
+  background:
+    radial-gradient(ellipse at 80% 10%, #7C5CFF55, transparent 35%),
+    radial-gradient(ellipse at 15% 90%, #2DD4BF45, transparent 40%),
+    linear-gradient(135deg, #8FC8E8, #76BDE0 55%, #F5F3FF);
+  color: #0E1F35;
+  border: 1px solid #FFFFFF90;
+  box-shadow: 0 18px 45px #365C7830;
+}
+
+.copy {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+  animation: fadeUp 0.8s ease;
+}
+
+.night h1 {
+  color: #0E1F35;
+  max-width: 470px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.night .copy p {
+  max-width: 440px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.8;
+  color: #18344B;
+  opacity: 1;
+}
+
+.btn {
+  display: inline-block;
+  background: #0E0F1A;
+  color: var(--paper);
+  border: 1px solid #0E0F1A;
+  border-radius: 30px;
+  padding: 12px 25px;
+  min-height: 45px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.night .btn {
+  background: #7C5CFF;
+  border-color: #7C5CFF;
+  color: white;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  background: #2DD4BF;
+  color: #0E0F1A;
+  border-color: #2DD4BF;
+}
+
+/* ===== Moon and Floating Words ===== */
+.sky {
+  position: relative;
+  height: 290px;
+  z-index: 1;
+}
+
+.moon {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: var(--paper);
+  box-shadow: 0 0 30px #FFFFFFAA, 0 0 65px #7C5CFF40;
+  animation: moonGlow 4s ease-in-out infinite;
+}
+
+.hi {
+  position: absolute;
+  padding: 6px 14px;
+  color: #18344B;
+  background: #FFFFFF65;
+  border: 1px solid #FFFFFFB5;
+  border-radius: 20px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+  animation: floating 4s ease-in-out infinite;
+}
+
+.h1 { left: 2%; top: 12%; }
+.h2 { right: 3%; top: 8%; animation-delay: 0.7s; }
+.h3 { left: 0; bottom: 20%; animation-delay: 1.4s; }
+.h4 { right: 0; bottom: 28%; animation-delay: 2s; }
+.h5 { left: 38%; bottom: 0; animation-delay: 2.6s; }
+
+/* ===== Stars ===== */
+.star {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: #7C5CFF;
+  border-radius: 50%;
+  animation: twinkle 2.5s infinite;
+}
+
+.s1 { left: 8%; top: 18%; }
+.s2 { left: 30%; top: 10%; animation-delay: 0.5s; }
+.s3 { left: 45%; bottom: 8%; animation-delay: 1s; }
+.s4 { left: 65%; top: 12%; animation-delay: 1.5s; }
+.s5 { right: 12%; top: 25%; animation-delay: 0.8s; }
+.s6 { right: 5%; bottom: 15%; animation-delay: 2s; }
+
+.shoot {
+  position: absolute;
+  top: 15%;
+  left: 10%;
+  width: 90px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #2DD4BF);
+  transform: rotate(25deg);
+  animation: shooting 6s infinite;
+}
+
+/* ===== Grid ===== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 22px;
+  background: var(--paper);
+  border: 1px solid #FFFFFF;
+  border-radius: 15px;
+  box-shadow: 0 7px 22px #365C7820;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: #7C5CFF;
+  box-shadow: 0 8px 18px #7C5CFF20;
+}
+
+.card h3 { color: var(--emerald); }
+
+.card p {
+  color: #536778;
+  font-family: 'Nunito', sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.chip {
+  padding: 10px 20px;
+  border: 1px solid var(--sage-dark);
+  border-radius: 25px;
+  background: transparent;
+  color: var(--sage-dark);
+  font-family: 'Nunito', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.chip:hover,
+.chip.on {
+  background: var(--sage-dark);
+  color: white;
+}
+
+/* ===== Finder ===== */
+.finder { align-items: center; text-align: center; }
+.finder .tags { justify-content: center; }
+.pick { color: var(--emerald); font-weight: 800; }
+
+/* ===== Instructors ===== */
+.person {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.avatar {
+  position: relative;
+  z-index: 1;
+  width: 112px;
+  height: 112px;
+  margin-bottom: -50px;
+  border-radius: 50%;
+  border: 4px solid #8FC8E8;
+  background: var(--baby-blue-light);
+}
+
+.avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.person .card {
+  width: 100%;
+  padding-top: 65px;
+  text-align: center;
+}
+
+.field { color: var(--emerald); font-weight: 800; }
+
+/* ===== Registration Form ===== */
+.form {
+  width: 100%;
+  max-width: 480px;
+  margin: auto;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.form input,
+.form select {
+  width: 100%;
+  min-height: 45px;
+  padding: 10px 14px;
+  border: 1px solid #8FC8E8;
+  border-radius: 9px;
+  background: white;
+  color: var(--ink);
+  font-family: 'Nunito', sans-serif;
+  font-size: 14px;
+}
+
+.form input:focus,
+.form select:focus {
+  outline: 2px solid #7C5CFF;
+  border-color: #7C5CFF;
+}
+
+.form .btn { align-self: flex-start; }
+
+/* ===== Footer ===== */
+.foot {
+  background: #0E0F1A;
+  color: var(--paper);
+  border-top: 3px solid #8FC8E8;
+}
+
+.foot .wrap {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+.foot .brand { margin-bottom: 8px; }
+.contact { color: #2DD4BF; font-weight: 800; }
+
+/* ===== Course Cards ===== */
+.course-word {
+  color: #365C78;
+  font-family: 'Poppins', sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+}
+
+.course-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 12px;
+}
+
+.course-badge {
+  background-color: #DDF1FA;
+  color: #365C78;
+  border: 1px solid #B7DEEF;
+  border-radius: 20px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 5px 10px;
+}
+
+.course-register {
+  background-color: #0E0F1A;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 17px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.course-register:hover {
+  background-color: #7C5CFF;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* ===== Animations ===== */
+@keyframes twinkle {
+  50% { opacity: 0.2; transform: scale(0.6); }
+}
+@keyframes floating {
+  50% { transform: translateY(-10px); }
+}
+@keyframes moonGlow {
+  50% { box-shadow: 0 0 65px rgba(255, 255, 255, 0.65); }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes shooting {
+  0%, 80%, 100% { opacity: 0; transform: translate(0, 0) rotate(25deg); }
+  5% { opacity: 1; }
+  20% { opacity: 0; transform: translate(220px, 100px) rotate(25deg); }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  h1 { font-size: 38px; }
+  h2 { font-size: 30px; }
+  .wrap { padding: 0 16px; }
+
+  .menu { display: block; }
+  .links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .links.open { display: flex; }
+  .nav { text-align: left; }
+
+  .night {
+    grid-template-columns: 1fr;
+    padding: 30px 22px;
+    gap: 10px;
+  }
+  .night h1 { font-size: 38px; }
+  .night .copy p { font-size: 15px; }
+  .sky { height: 240px; }
+  .moon { width: 125px; height: 125px; }
+  .hi { font-size: 12px; padding: 5px 11px; }
+  .grid { grid-template-columns: 1fr; }
+  .foot .wrap { flex-direction: column; }
+}
+
+/* ===== Hide elements (used by JavaScript) ===== */
+.hidden { display: none; }

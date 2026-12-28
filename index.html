@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>White Knight Institute</title>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Poppins:wght@500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="head">
+    <div class="wrap bar">
+      <div class="brand">White Knight</div>
+      <button type="button" class="menu">Menu</button>
+      <nav class="links">
+        <button type="button" class="nav on" data-page="home">Home</button>
+        <button type="button" class="nav" data-page="courses">Courses</button>
+        <button type="button" class="nav" data-page="instructors">Instructors</button>
+        <button type="button" class="nav" data-page="register">Register</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <!-- Home -->
+    <section id="home" class="page">
+
+      <div class="night">
+        <span class="star s1"></span>
+        <span class="star s2"></span>
+        <span class="star s3"></span>
+        <span class="star s4"></span>
+        <span class="star s5"></span>
+        <span class="star s6"></span>
+        <span class="shoot"></span>
+
+        <div class="copy">
+          <h1>Learn. Grow. Lead with White Knight</h1>
+          <p>
+            Learn a new language or skill at White Knight
+            Training and Languages Institute,
+            at your level and on your schedule.
+          </p>
+          <button type="button" class="btn" data-page="register">Register Now</button>
+        </div>
+
+        <div class="sky">
+          <div class="moon"></div>
+          <span class="hi h1">Hello</span>
+          <span class="hi h2">مرحبا</span>
+          <span class="hi h3">Bonjour</span>
+          <span class="hi h4">Hola</span>
+          <span class="hi h5">こんにちは</span>
+        </div>
+      </div>
+
+      <!-- Course Finder -->
+      <div class="card finder">
+        <h2>Not sure where to start?</h2>
+        <p>What do you want to learn for?</p>
+
+        <div class="tags">
+          <button type="button" class="chip goal" data-course="English">Study</button>
+          <button type="button" class="chip goal" data-course="Web Development">Work</button>
+          <button type="button" class="chip goal" data-course="French">Travel</button>
+          <button type="button" class="chip goal" data-course="Japanese">Fun</button>
+        </div>
+
+        <div id="suggestion" class="hidden">
+          <p class="pick"></p>
+          <button type="button" class="btn" id="take">Register for it</button>
+        </div>
+      </div>
+
+      <!-- Features -->
+      <div class="grid">
+        <div class="card">
+          <h3>Qualified Instructors</h3>
+          <p>Learn with teachers who know their subject and support you.</p>
+        </div>
+        <div class="card">
+          <h3>Different Levels</h3>
+          <p>From complete beginner to advanced, start where you are.</p>
+        </div>
+        <div class="card">
+          <h3>Flexible Times</h3>
+          <p>Choose the class times that fit your study or work.</p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Courses -->
+    <section id="courses" class="page hidden">
+      <h2>Our Courses</h2>
+
+      <div class="tags">
+        <button type="button" class="chip filter on" data-type="all">All</button>
+        <button type="button" class="chip filter" data-type="lang">Languages</button>
+        <button type="button" class="chip filter" data-type="train">Training</button>
+      </div>
+
+      <div class="grid" id="course-list"></div>
+    </section>
+
+    <!-- Instructors -->
+    <section id="instructors" class="page hidden">
+      <h2>Meet Our Instructors</h2>
+
+      <div class="grid">
+
+        <article class="person">
+          <div class="avatar">
+            <img src="https://api.dicebear.com/10.x/avataaars/svg?seed=Emma&topProbability=100&eyesProbability=0&eyebrowsProbability=0&mouthProbability=0&noseProbability=0&backgroundColor=f2b8b5" alt="Emma Wilson">
+          </div>
+          <div class="card">
+            <h3>Emma Wilson</h3>
+            <p class="field">English</p>
+            <p>Experienced English instructor who helps students improve their speaking and communication skills.</p>
+          </div>
+        </article>
+
+        <article class="person">
+          <div class="avatar">
+            <img src="https://api.dicebear.com/10.x/avataaars/svg?seed=Sophie&topProbability=100&eyesProbability=0&eyebrowsProbability=0&mouthProbability=0&noseProbability=0&backgroundColor=c5d5a8" alt="Sophie Martin">
+          </div>
+          <div class="card">
+            <h3>Sophie Martin</h3>
+            <p class="field">French &amp; Spanish</p>
+            <p>Passionate language teacher who makes learning new languages simple and enjoyable.</p>
+          </div>
+        </article>
+
+        <article class="person">
+          <div class="avatar">
+            <img src="https://api.dicebear.com/10.x/avataaars/svg?seed=Yuki&topProbability=100&eyesProbability=0&eyebrowsProbability=0&mouthProbability=0&noseProbability=0&backgroundColor=d4b8d9" alt="Yuki Tanaka">
+          </div>
+          <div class="card">
+            <h3>Yuki Tanaka</h3>
+            <p class="field">Japanese</p>
+            <p>Japanese language instructor who introduces students to the language and culture of Japan.</p>
+          </div>
+        </article>
+
+        <article class="person">
+          <div class="avatar">
+            <img src="https://api.dicebear.com/10.x/avataaars/svg?seed=Daniel&topProbability=100&eyesProbability=0&eyebrowsProbability=0&mouthProbability=0&noseProbability=0&backgroundColor=c5d5a8" alt="Daniel Carter">
+          </div>
+          <div class="card">
+            <h3>Daniel Carter</h3>
+            <p class="field">Web Development</p>
+            <p>Web development instructor focused on teaching students the basics of building websites.</p>
+          </div>
+        </article>
+
+        <article class="person">
+          <div class="avatar">
+            <img src="https://api.dicebear.com/10.x/avataaars/svg?seed=Olivia&topProbability=100&eyesProbability=0&eyebrowsProbability=0&mouthProbability=0&noseProbability=0&backgroundColor=f2b8b5" alt="Olivia Brown">
+          </div>
+          <div class="card">
+            <h3>Olivia Brown</h3>
+            <p class="field">Graphic Design</p>
+            <p>Creative designer who teaches visual design principles and digital creativity.</p>
+          </div>
+        </article>
+
+        <article class="person">
+          <div class="avatar">
+            <img src="https://api.dicebear.com/10.x/avataaars/svg?seed=Adam&topProbability=100&eyesProbability=0&eyebrowsProbability=0&mouthProbability=0&noseProbability=0&backgroundColor=d4b8d9" alt="Adam Smith">
+          </div>
+          <div class="card">
+            <h3>Adam Smith</h3>
+            <p class="field">German</p>
+            <p>German language instructor helping beginners develop their reading and speaking skills.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Register -->
+    <section id="register" class="page hidden">
+      <form class="card form">
+        <h2>Register</h2>
+
+        <label>
+          Name
+          <input type="text" name="name" required>
+        </label>
+
+        <label>
+          Email
+          <input type="email" name="email" required>
+        </label>
+
+        <label>
+          Phone number
+          <input type="tel" name="phone" required>
+        </label>
+
+        <label>
+          Course
+          <select name="course" required>
+            <option value="">Choose a course</option>
+          </select>
+        </label>
+
+        <button type="submit" class="btn">Send</button>
+
+        <p class="message hidden" role="alert"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="foot">
+    <div class="wrap">
+      <div>
+        <div class="brand">White Knight</div>
+        <p>Training and Languages Institute</p>
+      </div>
+      <div>
+        <p class="contact">Contact Us</p>
+        <p>Email: info@whiteknight.edu</p>
+        <p>Phone: +970 123 456 789</p>
+        <p>Address: 123 Learning Street</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
